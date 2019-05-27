@@ -1,4 +1,4 @@
-# Dependencies
+# Requirements
 
 As far as today (26/05/2019), **Xamarin** can only be *officially* developed in **Windows** or **MacOS**.
 
