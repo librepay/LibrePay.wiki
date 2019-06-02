@@ -1,5 +1,3 @@
-# Building
-
 Firstly you will have to install all the [required software][requirements] in order to build from source.
 
 Then you can continue from your favorite Editor/IDE
